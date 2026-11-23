@@ -1,3 +1,8 @@
+---
+title: "Sandbox matryoshka"
+description: "Sandbox Matryoshka: bubblewrap container inside KVM (with optional firecracker jailer as well)"
+pubDate: 2026-11-23
+---
 Sandbox Matryoshka: bubblewrap container inside KVM (with optional firecracker jailer as well)
 
 The idea is that an exploit or permissions misconfiguration which passes through the container or its kernel and cannot access KVM's VM-exit handling using the same kernel bug or something.
