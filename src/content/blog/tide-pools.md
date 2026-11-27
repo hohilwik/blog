@@ -5,6 +5,8 @@ pubDate: 2025-03-02
 tags: [observation, coast]
 ---
 
+This is a template post for my future reference because I often forget how the various markdown tags are set up. The content after this sentence is AI slop instead of the usual lorem ipsum.
+
 Low tide this morning was at 6:52, which meant arriving while the rock was still dark with the
 night's water. The pools left behind hold a whole displaced ocean in miniature hermit crabs
 trading shells, anemones closed to fists, a sculpin so still it reads as part of the rock until
